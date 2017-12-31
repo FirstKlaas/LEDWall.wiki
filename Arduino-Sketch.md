@@ -1,0 +1,4 @@
+# Arduino Sketch
+Basically the arduino serves as a dump framebuffer. It holds the pixel buffer for the LED stripe and pushes it to the stripe as soon as it is fully filled with new data. So all the bit and color manipulation stuff is done on the raspberry. 
+
+The main reason for this is the limited memory space on the arduino uno. Both, uno and leonardo, only 2,5 KB of RAM for dynamically allocated data (heap, stack, ...). If we build a LED matrix of 16 columns an 32 rows we end up by 512 LEDs. For every LED we need 3 bytes in the framebuffer. 512 * 3 = 1536 bytes. So there's simply not enough space left to be used by the sketch.
