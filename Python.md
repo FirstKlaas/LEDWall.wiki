@@ -1,4 +1,4 @@
-# The idea
+# The Idea
 Because of the computational and memory limitations of the arduino plattform, the more advanced stuff is don in the raspberry pi.
 
 To use the LE matrix in a pythonic way, I wrote a class called Display, wich offers all the convenience methods to hanle pixel manipulation on the LED matrix.
