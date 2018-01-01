@@ -1,11 +1,11 @@
 # The Idea
-Because of the computational and memory limitations of the arduino plattform, the more advanced stuff is don in the raspberry pi.
+Because of the computational and memory limitations of the arduino platform, the more advanced stuff is don in the raspberry pi.
 
-To use the LE matrix in a pythonic way, I wrote a class called Display, wich offers all the convenience methods to hanle pixel manipulation on the LED matrix.
+To use the LED matrix in a pythonic way, I wrote a class called Display, which offers all the convenience methods to handle pixel manipulation on the LED matrix.
 
-To update the pixel data on the arduino, just call the update method. It pushes all bytes via serial communication to the arduino. It is important that the boudrate on both sides are the same. I successfully used a boudrate of 1.000.000.
+To update the pixel data on the arduino, just call the update method. It pushes all bytes via serial communication to the arduino. It is important that the baudrate on both sides is the same. I successfully tested a baudrate of 1.000.000.
 
-A simple python script woul look like this:
+A simple python script would look like this:
 
  ```python
  from ledwall import Display
