@@ -1,0 +1,2 @@
+#A virtual Display in Python
+The display class is the main class to manipulate the LED matrix. It holds a second buffer locally on the raspberry (or whereever the python code runs) and offers methods to manipulate the pixels in the buffer. The class is also responsible for transmission of the pxel data to the matrix. Therefore the constructor needs the name of the serial port asl well as the baudrate. The baudrate must match the value in the arduino sketch.
